@@ -1,0 +1,26 @@
+{
+  "name": "roforge",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "RoForge — AI-powered Roblox creation platform",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "vite build",
+    "start": "node server/index.js",
+    "dev": "node server/index.js",
+    "check": "node scripts/smoke.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "three": "^0.170.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "vite": "^6.0.11"
+  }
+}
